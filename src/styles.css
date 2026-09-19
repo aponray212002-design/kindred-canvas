@@ -1,5 +1,6 @@
 @import "tailwindcss" source(none);
 @source "../src";
+@source inline("bg-mint bg-cyan bg-green bg-lilac");
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
